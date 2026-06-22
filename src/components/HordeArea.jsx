@@ -33,9 +33,8 @@ const styles = {
   },
   lockedBadge: {
     position: 'absolute',
-    top: '50%',
-    left: '50%',
-    transform: 'translate(-50%, -50%)',
+    top: '8px',
+    right: '8px',
     background: 'rgba(60, 45, 30, 0.85)',
     color: '#fff',
     padding: '4px 12px',
@@ -144,8 +143,7 @@ export default function HordeArea({
             {villainLocked && (
               <div style={{
                 ...styles.lockedBadge,
-                top: '50%', left: 'auto', right: '8px',
-                transform: 'translateY(-50%)',
+                top: '6px', right: '6px',
                 fontSize: '9px', padding: '2px 8px',
               }}>Locked</div>
             )}
