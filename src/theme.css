@@ -181,6 +181,38 @@ button {
 
 /* ── Responsive breakpoints ── */
 
+/* Desktop short-viewport tiers — the main board stacks two card rows in the
+   left column (Adventure Row + Discovered Locations) and two in the right
+   (Fortress + Villain). At common laptop heights the full-size 220px cards
+   overflow, so scale --card-* down progressively to keep everything on one
+   screen with no scrollbars. Only applies above the tablet breakpoint. */
+@media (min-width: 769px) and (max-height: 900px) {
+  :root {
+    --card-width: 150px;
+    --card-height: 195px;
+    --cube-size: 20px;
+    --slot-size: 18px;
+  }
+}
+
+@media (min-width: 769px) and (max-height: 820px) {
+  :root {
+    --card-width: 135px;
+    --card-height: 175px;
+    --cube-size: 18px;
+    --slot-size: 16px;
+  }
+}
+
+@media (min-width: 769px) and (max-height: 720px) {
+  :root {
+    --card-width: 120px;
+    --card-height: 158px;
+    --cube-size: 16px;
+    --slot-size: 15px;
+  }
+}
+
 /* Small tablet / large phone */
 @media (max-width: 768px) {
   :root {

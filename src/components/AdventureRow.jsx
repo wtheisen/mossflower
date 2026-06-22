@@ -2,14 +2,14 @@ import Card from './Card';
 
 const styles = {
   section: {
-    padding: '16px 24px',
+    padding: '10px 24px',
   },
   label: {
     fontSize: '12px',
     textTransform: 'uppercase',
     letterSpacing: '0.12em',
     color: 'var(--text-muted)',
-    marginBottom: '10px',
+    marginBottom: '6px',
     fontWeight: 700,
     fontFamily: 'var(--font-display)',
     fontStyle: 'italic',

@@ -15,23 +15,50 @@
   overflow: hidden;
 }
 
+/* Left & right columns become flex containers so their card rows share the
+   available height and fit on-screen without growing internal scrollbars.
+   THE #1 RULE: NO SCROLLING — overflow is hidden, and the desktop-height
+   media queries below scale --card-* down so everything fits at laptop sizes. */
 .left-column {
   flex: 1;
-  overflow-y: auto;
-  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
   min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Each row in the left column shares the vertical space evenly and is allowed
+   to shrink below its content's intrinsic height. */
+.left-column > .adventure-row,
+.left-column > .discovered-locations {
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
 }
 
 .right-column {
   flex-shrink: 0;
   border-left: 2px solid var(--border-card);
-  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.right-column > .horde-area {
+  flex: 1 1 auto;
+  min-height: 0;
+  justify-content: center;
 }
 
 .player-area {
   border-top: 2px solid var(--border-card);
   background: linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-elevated) 100%);
-  padding: 12px 24px;
+  padding: 8px 24px;
   flex-shrink: 0;
   overflow-x: auto;
 }

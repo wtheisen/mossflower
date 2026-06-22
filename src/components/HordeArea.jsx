@@ -2,11 +2,11 @@ import Card from './Card';
 
 const styles = {
   section: {
-    padding: '12px 16px',
+    padding: '10px 16px',
     display: 'flex',
     flexDirection: 'column',
     alignItems: 'center',
-    gap: '12px',
+    gap: '8px',
   },
   label: {
     fontSize: '12px',
