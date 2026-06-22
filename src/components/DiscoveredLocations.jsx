@@ -4,14 +4,14 @@ const BUST_TYPES_SET = new Set(['inexperience', 'vermin', 'wound']);
 
 const styles = {
   section: {
-    padding: '8px 24px 16px',
+    padding: '6px 24px 10px',
   },
   label: {
     fontSize: '12px',
     textTransform: 'uppercase',
     letterSpacing: '0.12em',
     color: 'var(--type-location)',
-    marginBottom: '10px',
+    marginBottom: '6px',
     fontWeight: 700,
     fontFamily: 'var(--font-display)',
     fontStyle: 'italic',
